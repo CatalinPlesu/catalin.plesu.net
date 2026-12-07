@@ -1,0 +1,51 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Monarch control center</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0;background:#e4e6e9;font-family:'DejaVu Sans',Verdana,Arial,sans-serif;font-size:13px;color:#22262b}
+*{box-sizing:border-box}
+button{font:inherit;color:inherit;cursor:pointer}
+.mono{font-family:'DejaVu Sans Mono',Consolas,monospace;font-size:12px}
+.app{min-height:1000px;display:flex;flex-direction:column}
+.top{display:flex;flex-wrap:wrap;align-items:center;gap:20px;padding:7px 16px;background:#2f343b;color:#e8eaed;font-size:12.5px}
+.brand{font-weight:700;color:#fff}
+.top .btn{background:#444b54;border-color:#5a626d;color:#fff}
+.dot{width:9px;height:9px;border-radius:50%;background:#3c8c4a;display:inline-block}
+.dot.red{background:#c0392b}.dot.amber{background:#c98a00}.dot.grey{background:#8b929c}
+.bar{height:9px;background:#d3d6db;border:1px solid #c3c7cd}
+.bar i{display:block;height:100%;background:#5d6b7c}
+.bar.green i{background:#4d8a56}.bar.red i{background:#b94a3d}
+.top .bar{background:#444b54;border-color:#5a626d}.top .bar i{background:#c8ccd2}
+.muted{color:#606770}.top .muted{color:#b4b9c1}
+.row{display:flex;align-items:center;gap:10px}.spread{justify-content:space-between}
+.body{display:flex;flex:1;align-items:stretch}
+.nav{width:178px;flex:none;padding:8px 0;border-right:1px solid #c3c7cd;display:flex;flex-direction:column;background:#f3f4f5}
+.nv{display:flex;justify-content:space-between;align-items:center;text-align:left;padding:7px 14px;border:0;border-left:3px solid transparent;background:transparent;font-size:13px}
+.nv:hover{background:#e6e8eb}.nv.on{background:#fff;border-left-color:#a80030;font-weight:700}
+.tag{font-size:11px;padding:1px 6px;border:1px solid #c3c7cd;background:#f3f4f5;color:#40464e;white-space:nowrap}
+.tag.warn{background:#fbf1d6;border-color:#e2c46b;color:#6b4e00}.tag.bad{background:#fbe3e0;border-color:#e0a8a1;color:#8c231a}.tag.good{background:#e3f1e5;border-color:#a3cca9;color:#255a2c}.tag.info{background:#e5ecf5;border-color:#aebfd6;color:#264a77}
+.main{flex:1;min-width:0;padding:12px 14px;display:flex;flex-direction:column;gap:10px}
+h1{font-size:17px;margin:0;font-weight:700}
+h2{font-size:12.5px;margin:0;padding:6px 10px;font-weight:700;background:#eceef0;border-bottom:1px solid #c3c7cd}
+.panel{background:#fff;border:1px solid #c3c7cd}
+.pb{padding:10px}
+.stats{display:flex;flex-wrap:wrap;background:#fff;border:1px solid #c3c7cd}
+.stat{padding:8px 16px;border-right:1px solid #dcdfe3;min-width:130px}
+.stat b{display:block;font-size:17px;font-family:'DejaVu Sans Mono',monospace;font-weight:700}
+.k{font-size:11px;color:#606770;margin-bottom:3px}
+.btn{padding:4px 10px;border:1px solid #a9aeb6;background:#f1f2f4;font-size:12.5px}
+.btn:hover{background:#e3e5e8}.btn.pri{background:#a80030;border-color:#7d0024;color:#fff;font-weight:700}
+.btn.on{background:#fff;border-color:#22262b;font-weight:700}.btn.danger{color:#8c231a;border-color:#c98a84}.btn.sm{padding:1px 7px;font-size:11.5px}
+table{width:100%;border-collapse:collapse;font-size:12.5px}
+th{text-align:left;font-weight:700;color:#40464e;background:#eceef0;padding:5px 9px;border-bottom:1px solid #c3c7cd;white-space:nowrap}
+td{padding:4px 9px;border-bottom:1px solid #e4e6e9;vertical-align:middle}
+tr.sel td,tr.click:hover td{background:#e8eef7}
+.tblwrap{overflow-x:auto}
