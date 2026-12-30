@@ -5,22 +5,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#2f343b">
+<script>(()=>{let t="light";try{t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){}document.documentElement.dataset.theme=t;const m=document.querySelector('meta[name="theme-color"]');if(m)m.content=t==="dark"?"#1a1d21":"#2f343b";})();</script>
 <title>Cătălin Pleșu</title>
-<meta name="description" content="Cătălin Pleșu – .NET Engineer. Backend services in C# and ASP.NET Core.">
+<meta name="description" content="Cătălin Pleșu — C# developer in Chișinău into Linux, self-hosting on k3s, and ergonomic keyboards.">
 <link rel="icon" href="assets/favicon.ico">
 <link rel="preload" href="assets/fonts/sora-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/sora-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-html{scrollbar-gutter:stable;scroll-behavior:smooth}
+html{scrollbar-gutter:stable}
 @font-face{font-family:"Sora";font-weight:100 800;font-display:swap;src:url("assets/fonts/sora-latin-ext.woff2") format("woff2");unicode-range:U+0100-02BA,U+1E00-1E9F,U+A720-A7FF}
 @font-face{font-family:"Sora";font-weight:100 800;font-display:swap;src:url("assets/fonts/sora-latin.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+2000-206F,U+20AC}
-html[data-theme="dark"]{--bg:#1d2024;--tile:#262a2f;--head:#2f343b;--line:#3e444c;--line2:#333940;--tx:#e8eaed;--mu:#9aa0a9;--ac:#c9334d;--ac-h:#d03b55;--ac-dk:#8f1f33;--ac-fg:#f27a8d;--ac-tx:#fff;--chip:#2f343b;--chip-tx:#c6cbd2;--chip-line:#464d55;--btn:#343a41;--btn-line:#565d66;--btn-h:#3d444d;--sel:#343a41;--ok:#58b368;--ok-bg:#243628;--ok-tx:#7cc08a;--ok-bd:#3c5c44;--warn-bg:#3a3220;--warn-tx:#e6c878;--warn-bd:#7a662b;--top:#1a1d21;--top-tx:#e8eaed;--top-mu:#b4b9c1;--top-hi:#2b3036;--top-bd:#464d55;--top-line:#101317;color-scheme:dark}
-html[data-theme="light"]{--bg:#e4e6e9;--tile:#fff;--head:#eceef0;--line:#c3c7cd;--line2:#dcdfe3;--tx:#22262b;--mu:#606770;--ac:#a80030;--ac-h:#c00039;--ac-dk:#7d0024;--ac-fg:#a80030;--ac-tx:#fff;--chip:#f3f4f5;--chip-tx:#40464e;--chip-line:#dcdfe3;--btn:#f1f2f4;--btn-line:#a9aeb6;--btn-h:#e3e5e8;--sel:#e9ebee;--ok:#3c8c4a;--ok-bg:#e3f1e5;--ok-tx:#255a2c;--ok-bd:#a3cca9;--warn-bg:#fbf1d6;--warn-tx:#6b4e00;--warn-bd:#e2c46b;--top:#2f343b;--top-tx:#e8eaed;--top-mu:#b4b9c1;--top-hi:#444b54;--top-bd:#5a626d;--top-line:#1f2429;color-scheme:light}
-body{background:var(--bg);color:var(--tx);font:13px/1.5 Sora,system-ui,sans-serif;min-height:100vh}
-.mono{font-family:ui-monospace,'DejaVu Sans Mono',Consolas,Menlo,monospace;font-size:12px}
-.d{color:var(--mu)}
-.k{font-size:11px;font-weight:600;color:var(--mu)}
+html[data-theme="dark"]{--bg:#1d2024;--tile:#262a2f;--head:#2c3138;--line:#3e444c;--line2:#333940;--tx:#eef0f3;--tx2:#cfd5dd;--mu:#9ba2ac;--ac:#c9334d;--ac-h:#d03b55;--ac-dk:#8f1f33;--ac-fg:#f27a8d;--ac-tx:#fff;--chip:#2f343b;--chip-tx:#d0d5dc;--chip-line:#464d55;--btn:#343a41;--btn-line:#565d66;--btn-h:#3d444d;--sel:#343a41;--ok:#58b368;--ok-bg:#243628;--ok-tx:#7cc08a;--ok-bd:#3c5c44;--top:#1a1d21;--top-tx:#e8eaed;--top-mu:#b4b9c1;--top-hi:#2b3036;--top-bd:#464d55;--top-line:#101317;color-scheme:dark}
+html[data-theme="light"]{--bg:#e4e6e9;--tile:#fff;--head:#f0f2f4;--line:#c3c7cd;--line2:#dcdfe3;--tx:#1d2126;--tx2:#2f353d;--mu:#5c636c;--ac:#a80030;--ac-h:#c00039;--ac-dk:#7d0024;--ac-fg:#a80030;--ac-tx:#fff;--chip:#f3f4f5;--chip-tx:#3b4149;--chip-line:#d8dce0;--btn:#f1f2f4;--btn-line:#a9aeb6;--btn-h:#e3e5e8;--sel:#e9ebee;--ok:#3c8c4a;--ok-bg:#e3f1e5;--ok-tx:#255a2c;--ok-bd:#a3cca9;--top:#2f343b;--top-tx:#e8eaed;--top-mu:#b4b9c1;--top-hi:#444b54;--top-bd:#5a626d;--top-line:#1f2429;color-scheme:light}
+body{background:var(--bg);color:var(--tx);font:15px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.brand,.nav ul a{font-family:Sora,system-ui,-apple-system,sans-serif}
+.mono{font-family:ui-monospace,"DejaVu Sans Mono",Consolas,Menlo,monospace;font-size:13px}
+.d{color:var(--tx2);max-width:62ch}
+.mu{color:var(--mu)}
+.k{font-size:12px;font-weight:600;color:var(--mu)}
 a{color:inherit;text-decoration:none}
 img{display:block}
 ul{list-style:none}
@@ -30,141 +33,142 @@ strong{font-weight:600}
 .nav :focus-visible,.nic:focus-visible,#lb :focus-visible{outline-color:var(--top-tx)}
 #app{min-height:100vh;display:flex;flex-direction:column}
 #app .grid{flex:1 0 auto;width:100%;align-content:start}
+#app .grid:focus{outline:none}
 
-.nav{position:sticky;top:0;z-index:20;display:flex;align-items:stretch;gap:8px;padding:0 12px;height:42px;background:var(--top);color:var(--top-tx);border-bottom:1px solid var(--top-line)}
-.brand{display:flex;align-items:center;gap:8px;font-weight:700;font-size:13px;color:var(--top-tx);white-space:nowrap}
+.nav{position:sticky;top:0;z-index:20;display:flex;align-items:stretch;gap:8px;padding:0 14px;height:44px;background:var(--top);color:var(--top-tx);border-bottom:1px solid var(--top-line)}
+.brand{display:flex;align-items:center;gap:8px;font-weight:700;font-size:14px;color:var(--top-tx);white-space:nowrap;padding:0 4px}
 .brand i{width:10px;height:10px;background:var(--ac);flex:none}
 .nav ul{display:flex;align-items:stretch;height:100%}
 .nav ul li{display:flex}
-.nav ul button{font-size:13px;color:var(--top-mu);padding:0 12px;white-space:nowrap;position:relative}
-.nav ul button:hover{color:var(--top-tx);background:var(--top-hi)}
-.nav ul button[aria-current="page"]{color:var(--top-tx);font-weight:600}
-.nav ul button[aria-current="page"]::after{content:"";position:absolute;left:12px;right:12px;bottom:0;height:3px;background:var(--ac)}
-.nav ul button.cta{padding:0 8px;font-weight:600}
-.nav ul button.cta>span{display:inline-flex;align-items:center;height:26px;padding:0 12px;background:var(--ac);color:var(--ac-tx);border:1px solid var(--ac-dk)}
-.nav ul button.cta:hover{background:none;color:var(--top-tx)}
-.nav ul button.cta:hover>span{background:var(--ac-h)}
-.nav ul button.cta[aria-current="page"]::after{background:var(--top-tx)}
-.nic{width:28px;height:28px;flex:none;align-self:center;margin-left:auto;display:grid;place-items:center;background:var(--top-hi);border:1px solid var(--top-bd);color:var(--top-tx);cursor:pointer;padding:0}
+.nav ul a{display:flex;align-items:center;font-size:13.5px;color:var(--top-mu);padding:0 13px;white-space:nowrap;position:relative}
+.nav ul a:hover{color:var(--top-tx);background:var(--top-hi)}
+.nav ul a[aria-current="page"]{color:var(--top-tx);font-weight:600}
+.nav ul a[aria-current="page"]::after{content:"";position:absolute;left:13px;right:13px;bottom:0;height:3px;background:var(--ac)}
+.nic{width:30px;height:30px;flex:none;align-self:center;margin-left:auto;display:grid;place-items:center;background:var(--top-hi);border:1px solid var(--top-bd);color:var(--top-tx);cursor:pointer;padding:0}
 .nic:hover{color:#fff;border-color:#8b929c}
 .nic svg{width:15px;height:15px}
 .nic .sun{display:none}
 html[data-theme="light"] .nic .sun{display:block}
 html[data-theme="light"] .nic .moon{display:none}
 
-.grid{max-width:1160px;margin:0 auto;padding:12px 16px 16px;display:grid;grid-template-columns:repeat(4,1fr);grid-auto-flow:dense;gap:12px}
+.grid{max-width:1160px;margin:0 auto;padding:14px 16px 20px;display:grid;grid-template-columns:repeat(4,1fr);grid-auto-flow:dense;gap:12px}
 .w2{grid-column:span 2}.w3{grid-column:span 3}.w4{grid-column:span 4}
 .t{background:var(--tile);border:1px solid var(--line);display:flex;flex-direction:column;min-width:0}
-.th{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:30px;padding:4px 12px;background:var(--head);border-bottom:1px solid var(--line)}
-.th :is(h2,.ttl){font-size:13px;font-weight:600;line-height:20px}
-.thr{font-size:12px;font-weight:600;color:var(--ac-fg);white-space:nowrap}
+.th{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:32px;padding:6px 14px;background:var(--head);border-bottom:1px solid var(--line)}
+.th :is(h2,.ttl){font-family:system-ui,-apple-system,sans-serif;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mu);line-height:20px}
+.thr{font-size:13px;font-weight:600;color:var(--ac-fg);white-space:nowrap}
 .thr:hover{text-decoration:underline}
-.tb{padding:12px;min-width:0;flex:1}
-h1{font-size:20px;font-weight:600;line-height:1.25}
-h2,h3{font-size:15px;font-weight:600;line-height:1.35}
-p{line-height:1.5}
-.chips{display:flex;flex-wrap:wrap;gap:4px}
-.chips span{font-size:11px;line-height:16px;background:var(--chip);color:var(--chip-tx);border:1px solid var(--chip-line);padding:1px 6px;white-space:nowrap}
-.btn{display:inline-flex;align-items:center;height:28px;padding:0 12px;font-size:13px;font-weight:600;background:var(--btn);border:1px solid var(--btn-line);color:var(--tx);cursor:pointer;white-space:nowrap}
+.tb{padding:14px 16px;min-width:0;flex:1}
+h1{font-size:clamp(24px,3vw,28px);font-weight:700;line-height:1.2;letter-spacing:-0.02em}
+h2,h3{font-size:17px;font-weight:600;line-height:1.35;letter-spacing:-0.01em}
+p{line-height:1.6}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chips span{font-size:12px;line-height:18px;background:var(--chip);color:var(--chip-tx);border:1px solid var(--chip-line);padding:1px 8px;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;height:30px;padding:0 12px;font-size:13px;font-weight:600;background:var(--btn);border:1px solid var(--btn-line);color:var(--tx);cursor:pointer;white-space:nowrap}
 .btn:hover{background:var(--btn-h)}
 .filters .btn[aria-pressed="true"]{background:var(--ac);border-color:var(--ac-dk);color:var(--ac-tx)}
-.badge{font-size:11px;font-weight:600;line-height:16px;padding:1px 7px;border:1px solid;white-space:nowrap}
-.badge.warn{background:var(--warn-bg);color:var(--warn-tx);border-color:var(--warn-bd)}
+.badge{font-size:12px;font-weight:600;line-height:18px;padding:1px 8px;border:1px solid;white-space:nowrap}
 .badge.ok{background:var(--ok-bg);color:var(--ok-tx);border-color:var(--ok-bd)}
-.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--ok);flex:none}
-.go{font-size:.85em;margin-left:4px;color:var(--ac-fg);font-weight:600}
+.go{font-size:.88em;margin-left:3px;color:var(--ac-fg);font-weight:600}
 .t h3 a:hover{text-decoration:underline}
 .ico{display:inline-block;width:20px;height:20px;background:currentColor;-webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat;flex:none}
 
-.ph{grid-column:1/-1;display:flex;align-items:flex-end;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;padding:2px 0 0}
+.ph{grid-column:1/-1;display:flex;align-items:flex-end;justify-content:space-between;gap:10px 16px;flex-wrap:wrap;padding:4px 0}
+.ph .d{margin-top:4px;font-size:14.5px}
 .ph .tools{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.filters{display:flex;gap:4px;flex-wrap:wrap}
+.filters{display:flex;gap:5px;flex-wrap:wrap}
 
 .t.cells{display:grid;gap:1px;background:var(--line);padding:0}
-.t.cells.kv{grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
+.t.cells.kv{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
 .cells.contact{grid-template-columns:repeat(5,1fr)}
-.cell{background:var(--tile);padding:8px 12px;display:flex;flex-direction:column;gap:2px;min-width:0}
-.cell b{font-size:13px;font-weight:600;line-height:1.35;display:flex;align-items:center;gap:7px;min-width:0}
+.cell{background:var(--tile);padding:10px 14px;display:flex;flex-direction:column;gap:2px;min-width:0}
+.cell b{font-size:14px;font-weight:600;line-height:1.4;display:flex;align-items:center;gap:7px;min-width:0}
 .cells.contact .cell{flex-direction:row;align-items:center;gap:10px}
 .cells.contact .cell .ico{color:var(--mu)}
 .cells.contact .cell div{display:flex;flex-direction:column;gap:1px;min-width:0}
+.cells.contact .cell .mu{font-size:12.5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 a.cell:hover{background:var(--sel)}
 
-.profile .tb{display:flex;gap:16px;align-items:stretch}
-.pface{width:160px;flex:none;position:relative;aspect-ratio:337/470;align-self:flex-start}
+.profile .tb{display:flex;gap:20px;align-items:stretch}
+.pface{width:168px;flex:none;position:relative;aspect-ratio:337/470;align-self:flex-start;border:1px solid var(--line2)}
 .pface picture,.pface img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0%}
-.ptext{flex:1;min-width:0}
-.ptext p{margin-top:4px}
-.bio{margin-top:10px;color:var(--mu)}
-.stack .tb{display:flex;flex-direction:column;gap:10px}
-.grp{display:flex;flex-direction:column;gap:4px;align-items:flex-start}
+.ptext{flex:1;min-width:0;display:flex;flex-direction:column;gap:10px}
+.ptext p{max-width:60ch;color:var(--tx2)}
+.stack .tb{display:flex;flex-direction:column;gap:12px}
+.grp{display:flex;flex-direction:column;gap:5px;align-items:flex-start}
+.list-simple{display:flex;flex-direction:column;gap:6px}
+.list-simple li{color:var(--tx2);line-height:1.5}
+.list-simple li strong{color:var(--tx)}
 
-.feat .tb{display:block;position:relative;padding:0;min-height:200px;flex:1}
-.feat .ftext{padding:12px;width:50%;min-height:200px;display:flex;flex-direction:column;gap:6px;justify-content:center;min-width:0}
-.feat .tb>img{position:absolute;top:0;bottom:0;left:50%;width:50%;height:100%;object-fit:cover}
+.split2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);padding:0}
+.split2 .th{grid-column:1/-1}
+.split2 .pane{background:var(--tile);padding:16px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.split2 .links{margin-top:auto;padding-top:6px;display:flex;flex-wrap:wrap;gap:14px;font-size:13.5px;font-weight:600}
+.split2 .links a{color:var(--ac-fg)}
+.split2 .links a:hover{text-decoration:underline}
 
-.thead{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px;padding:5px 12px;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--mu);border-bottom:1px solid var(--line)}
-.row{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px;padding:10px 12px;border-bottom:1px solid var(--line2);align-items:start;min-width:0}
+.thead{display:grid;grid-template-columns:180px minmax(0,1fr);gap:14px;padding:6px 16px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--mu);border-bottom:1px solid var(--line)}
+.row{display:grid;grid-template-columns:180px minmax(0,1fr);gap:14px;padding:14px 16px;border-bottom:1px solid var(--line2);align-items:start;min-width:0}
 .rows .row:last-child{border-bottom:0}
-.row .when{color:var(--mu);white-space:nowrap}
+.row .when{color:var(--mu);white-space:nowrap;padding-top:2px}
 .row h3 a{display:inline-flex;align-items:center}
-.row .d{margin-top:2px}
-.row .chips{margin-top:8px}
+.row .d{margin-top:6px}
+.row .sub{color:var(--mu);font-size:13.5px;margin-top:2px}
+.row .chips{margin-top:10px}
 a.row:hover{background:var(--sel)}
 .ttl{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .svc{display:inline-flex;align-items:center;gap:8px;font-weight:600}
 .svc .ico{width:16px;height:16px;color:var(--mu)}
-.pg-contact .thead,.pg-contact .row{grid-template-columns:180px minmax(0,1fr) minmax(0,1.2fr) 18px;align-items:center}
+.pg-contact .thead,.pg-contact .row{grid-template-columns:180px minmax(0,1fr) minmax(0,1.2fr) 24px;align-items:center}
 .t.cells .th{grid-column:1/-1}
-.em{user-select:none;-webkit-user-select:none}
 
 .pg-projects{grid-template-columns:repeat(6,1fr)}
 .pg-projects .proj{grid-column:span 2}
 .pg-projects .proj.wide{grid-column:span 3}
+@media (min-width:1021px){.pg-projects.filtered .proj{grid-column:span 3}}
 .proj{padding:0}
-.proj[hidden],.pdiv[hidden]{display:none}
-.proj .cover{aspect-ratio:16/10;position:relative;overflow:hidden;background:var(--head);cursor:zoom-in}
+.proj[hidden]{display:none}
+.proj .cover{aspect-ratio:16/10;position:relative;overflow:hidden;background:var(--head);cursor:zoom-in;border-bottom:1px solid var(--line2)}
 .proj.wide .cover{aspect-ratio:2/1}
 .proj .cover img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
 .proj .cover:hover img{transform:scale(1.03)}
-.proj .cover .count{position:absolute;left:8px;bottom:8px;font-size:11px;font-weight:600;color:#fff;background:#000b;padding:1px 7px}
+.proj .cover .count{position:absolute;left:10px;bottom:10px;font-size:12px;font-weight:600;color:#fff;background:#000c;padding:2px 8px}
 .cover:focus-visible{outline-offset:-2px}
-.proj .pb{padding:10px 12px 12px;display:flex;flex-direction:column;flex:1;min-width:0}
-.proj .meta{display:flex;align-items:center;gap:8px;margin-bottom:2px}
+.proj .pb{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1;min-width:0;gap:6px}
+.proj .meta{display:flex;align-items:center;justify-content:space-between;gap:8px}
 .proj .meta .k{text-transform:uppercase;letter-spacing:.06em}
-.proj .d{margin-top:4px}
-.proj .chips{margin-top:8px}
-.proj .links{margin-top:auto;padding-top:10px;border-top:1px solid var(--line2);display:flex;gap:14px;font-weight:600}
+.proj .d{margin-top:2px;font-size:14.5px}
+.proj .chips{margin-top:6px}
+.proj .links{margin-top:auto;padding-top:12px;border-top:1px solid var(--line2);display:flex;flex-wrap:wrap;gap:14px;font-size:13.5px;font-weight:600}
 .proj .links a{color:var(--ac-fg)}
 .proj .links a:hover{text-decoration:underline}
-.pdiv{grid-column:1/-1;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--mu);border-top:1px solid var(--line);padding-top:10px}
 
 #lb{position:fixed;inset:0;z-index:50;background:#000e;display:none;overflow:auto;padding:28px 16px;cursor:zoom-out}
 #lb.on{display:block}
-#lb .in{max-width:880px;margin:0 auto;display:grid;gap:12px}
-#lb h2{color:#fff;text-align:center;font-size:15px}
-#lb img{width:100%}
-#lb .x{position:fixed;top:12px;right:16px;width:36px;height:36px;display:grid;place-items:center;color:#fff;font-size:22px;line-height:1;background:#ffffff1a;border:1px solid #ffffff33;cursor:pointer}
+#lb .in{max-width:920px;margin:0 auto;display:grid;gap:18px;cursor:default}
+#lb h2{color:#fff;text-align:center;font-size:16px}
+#lb figure{display:grid;gap:6px;justify-items:center}
+#lb img{max-height:85vh;width:auto;max-width:100%;margin:0 auto}
+#lb figcaption{color:#cfd5dd;font-size:13px;text-align:center}
+#lb .x{position:fixed;top:12px;right:16px;width:38px;height:38px;display:grid;place-items:center;color:#fff;font-size:22px;line-height:1;background:#000c;border:1px solid #ffffff4d;cursor:pointer}
+#lb .x:hover{background:#000;border-color:#fff}
 
-footer{max-width:1160px;margin:auto auto 0;width:100%;padding:10px 16px 14px;text-align:center;font-size:11px;color:var(--mu);border-top:1px solid var(--line)}
+footer{max-width:1160px;margin:auto auto 0;width:100%;padding:12px 16px 16px;text-align:center;font-size:12px;color:var(--mu);border-top:1px solid var(--line)}
 
 @media (prefers-reduced-motion:reduce){.proj .cover img{transition:none}}
 @media (max-width:1020px){
-  .grid{grid-template-columns:repeat(2,1fr);gap:10px;padding:10px 12px 14px}
+  .grid{grid-template-columns:repeat(2,1fr);gap:10px;padding:12px 12px 16px}
   .w2,.w3,.w4{grid-column:span 2}
   .pg-projects{grid-template-columns:repeat(2,1fr)}
   .pg-projects .proj{grid-column:auto}
   .pg-projects .proj.wide{grid-column:span 2}
   .nav{gap:6px;padding:0 10px}
-  .nav ul button{padding:0 9px}
+  .nav ul a{padding:0 9px}
   .profile .tb{flex-direction:column}
   .profile .pface{width:100%;max-width:200px;height:auto;aspect-ratio:337/470;align-self:center}
-  .cells.contact{background:var(--tile);grid-template-columns:repeat(2,1fr)}
-  .cells.contact .cell{border-bottom:1px solid var(--line2)}
-  .cells.contact .cell:last-child{border-bottom:0}
-  .feat .tb{min-height:0}
-  .feat .ftext{width:100%;min-height:0}
-  .feat .tb>img{position:static;width:100%;height:190px}
+  .cells.contact{background:var(--line);grid-template-columns:repeat(2,1fr)}
+  .cells.contact .cell:last-child{grid-column:span 2}
+  .split2{grid-template-columns:1fr}
 }
 @media (max-width:600px){
   .grid{grid-template-columns:1fr;gap:10px;padding:10px 12px 14px}
@@ -172,31 +176,41 @@ footer{max-width:1160px;margin:auto auto 0;width:100%;padding:10px 16px 14px;tex
   .pg-projects{grid-template-columns:1fr}
   .pg-projects .proj.wide{grid-column:span 1}
   .brand span{display:none}
+  .brand{padding:0 8px}
   .nav ul{overflow-x:auto;scrollbar-width:none}
   .nav ul::-webkit-scrollbar{display:none}
-  .nav ul button{padding:0 8px}
+  .nav ul a{padding:0 8px}
   .thead{display:none}
-  .row{grid-template-columns:1fr;gap:2px}
-  .pg-contact .thead,.pg-contact .row{grid-template-columns:auto minmax(0,1fr) 18px}
+  .row{grid-template-columns:1fr;gap:4px}
+  .pg-contact .thead,.pg-contact .row{grid-template-columns:auto minmax(0,1fr) 24px}
   .addr{display:none}
   .t.cells{grid-template-columns:1fr}
   .cells.contact{background:var(--line)}
-  .cells.contact .cell{border-bottom:0}
+  .cells.contact .cell:last-child{grid-column:auto}
   .proj .cover,.proj.wide .cover{aspect-ratio:16/9}
 }
 </style>
 </head>
 <body>
 <div id="app"></div>
+<noscript><p style="padding:24px;font-family:system-ui,sans-serif">Cătălin Pleșu — Backend .NET developer in Chișinău. Enable JavaScript to view projects and contact details.</p></noscript>
 
 <script>
 const A = "assets/";
-const ICON = (n, extra = "") => `style="--i:url(${A}icons/${n}.svg);${extra}"`;
+const D = s => new TextDecoder().decode(Uint8Array.from(atob([...s].reverse().join("")), c => c.charCodeAt(0)));
+const C = {
+  email: "=QXZu5SdzVGbwBkbpxWY0F2Y",
+  tg: ["==QdzVGbw5WasFGdhNGQ", "==QdzVGbw5WasFGdhN2Ll1mL09yL6MHc0RHa"],
+  gh: ["1NXZsBlbpxWY0F2Q", "==QdzVGbQ5WasFGdhN0Lt92YuIWdoRXan9yL6MHc0RHa"],
+  fj: ["==Adl5mL1NXZsBnL0l2Z", "0VmbuU3clxGcuQXan9yL6MHc0RHa"],
+  li: ["==QdZicZsBFIulGbDSMdDS8Q", "vU3clxGct4WasFGdhN2Lul2Lt92Yu4WakV2aulGbuc3d39yL6MHc0RHa"],
+  cv: ["PDF", "=YGZw5SZtV3clJ3L0VmbuU3clxGcuMHdlN3ch9yL6MHc0RHa"],
+};
+const ICON = n => `style="--i:url(${A}icons/${n}.svg)" aria-hidden="true"`;
 const photo = `<picture><source srcset="${A}profile.avif" type="image/avif"><source srcset="${A}profile.webp" type="image/webp"><img src="${A}profile.png" alt="Portrait of Cătălin Pleșu" width="337" height="470" fetchpriority="high"></picture>`;
-const RESUME = "https://assets.plesu.net/resume.pdf";
+const RESUME = () => D(C.cv[1]);
 const chips = a => `<div class="chips">${a.map(s=>`<span>${s}</span>`).join("")}</div>`;
 const T = (cls, inner, tag = "div", attrs = "") => `<${tag} class="t ${cls}" ${attrs}>${inner}</${tag}>`;
-const go = p => `data-go="${p}"`;
 const addr = u => u.replace(/^https?:\/\/(www\.)?/, "");
 
 const MOON_SVG = `<svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>`;
@@ -204,154 +218,206 @@ const SUN_SVG = `<svg class="sun" viewBox="0 0 24 24" fill="none" stroke="curren
 
 const PAGES = {
 home: () => [
-  `  <div class="t w4 cells kv">
-    <div class="cell"><span class="k">Now</span><b><span class="dot"></span>.NET Engineer @ Esempla Systems</b></div>
-    <div class="cell"><span class="k">Based in</span><b>Chișinău, Moldova</b></div>
+  `<div class="t w4 cells kv">
+    <div class="cell"><span class="k">Day job</span><b>Esempla Systems</b></div>
+    <div class="cell"><span class="k">Home</span><b>Chișinău, Moldova</b></div>
     <div class="cell"><span class="k">Local time</span><b class="mono clock"></b></div>
   </div>`,
   T("w3 profile", `
-    <div class="th"><span class="ttl">.NET Engineer</span></div>
+    <div class="th"><span class="ttl">About</span></div>
     <div class="tb">
       <div class="pface">${photo}</div>
       <div class="ptext">
         <h1>Cătălin Pleșu</h1>
-        <p>Backend .NET engineer building reliable services.</p>
-        <p class="bio">I'm a <strong>.NET engineer</strong> who likes understanding how things work, from backend services down to hardware. Outside of work I build my own ergonomic keyboards, run Linux and GrapheneOS, and research <strong>keyboard layout optimization</strong>, which was also my master's thesis.</p>
+        <p>Backend .NET developer — always prefer Linux. Learning F# too, hoping to be the 38th person to use it professionally.</p>
+        <p>Mostly into hardware and software I can repair, tweak, or run myself: column-staggered split keyboards, open hardware, and self-hosting at home instead of renting a bunch of cloud VMs.</p>
       </div>
     </div>`, "section"),
   T("stack", `
-    <div class="th"><h2>Stack</h2></div>
+    <div class="th"><h2>What I use</h2></div>
     <div class="tb">
-      <div class="grp"><span class="k">Languages</span>${chips(["C#","Go","Python"])}</div>
-      <div class="grp"><span class="k">Platform</span>${chips(["Linux","OCI Containers"])}</div>
-      <div class="grp"><span class="k">Learning</span><span class="d">Kubernetes on a homelab cluster</span></div>
-    </div>`, "section", `aria-label="Tech stack"`),
+      <div class="grp"><span class="k">Comfortable</span>${chips(["C#","Python","Linux"])}</div>
+      <div class="grp"><span class="k">Just getting started</span>${chips(["F#"])}</div>
+      <div class="grp"><span class="k">Infra &amp; data</span>${chips(["Kubernetes","Azure","PostgreSQL","SQL Server","Redis","Podman"])}</div>
+    </div>`, "section", `aria-label="Tools and languages"`),
   T("w4 cells contact", `
-    <div class="th"><h2>Contact</h2></div>
-    <a class="cell" href="https://github.com/CatalinPlesu" target="_blank" rel="noopener"><i class="ico" ${ICON("github")}></i><div><b>GitHub</b><span class="d mono">CatalinPlesu</span></div></a>
-    <a class="cell" href="https://www.linkedin.com/in/catalin-plesu/" target="_blank" rel="noopener"><i class="ico" ${ICON("linkedin-in")}></i><div><b>LinkedIn</b><span class="d mono">Cătălin Pleșu</span></div></a>
-    <a class="cell" href="https://t.me/catalinplesu" target="_blank" rel="noopener"><i class="ico" ${ICON("telegram")}></i><div><b>Telegram</b><span class="d mono">@catalinplesu</span></div></a>
-    <a class="cell" href="https://www.youtube.com/channel/UC752pTuCebS37pCYwYPirow" target="_blank" rel="noopener"><i class="ico" ${ICON("youtube")}></i><div><b>YouTube</b><span class="d mono">Channel</span></div></a>
-    <a class="cell" href="${RESUME}" target="_blank" rel="noopener"><i class="ico" ${ICON("file-lines")}></i><div><b>Résumé</b><span class="d mono">PDF</span></div></a>`, "section"),
-  T("w4 feat", `
-    <div class="th"><h2>Featured project</h2><a class="thr" href="#" ${go("projects")}>All projects</a></div>
-    <div class="tb">
-      <div class="ftext">
-        <h3>Mandelbrot Visualizer</h3>
-        <p class="d">Interactive fractal explorer in Rust: multithreaded rendering, zoom and color schemes.</p>
-        ${chips(["Rust","Dear ImGui"])}
+    <div class="th"><h2>Around the web</h2></div>
+    <a class="cell" href="${D(C.gh[1])}" target="_blank" rel="noopener"><i class="ico" ${ICON("github")}></i><div><b>GitHub</b><span class="mu mono">${D(C.gh[0])}</span></div></a>
+    <a class="cell" href="${D(C.fj[1])}" target="_blank" rel="noopener"><i class="ico" ${ICON("git")}></i><div><b>Forgejo</b><span class="mu mono">${D(C.fj[0])}</span></div></a>
+    <a class="cell" href="${D(C.li[1])}" target="_blank" rel="noopener"><i class="ico" ${ICON("linkedin-in")}></i><div><b>LinkedIn</b><span class="mu mono">${D(C.li[0])}</span></div></a>
+    <a class="cell" href="${D(C.tg[1])}" target="_blank" rel="noopener"><i class="ico" ${ICON("telegram")}></i><div><b>Telegram</b><span class="mu mono">${D(C.tg[0])}</span></div></a>
+    <a class="cell" href="${RESUME()}" target="_blank" rel="noopener"><i class="ico" ${ICON("file-lines")}></i><div><b>Résumé</b><span class="mu mono">${C.cv[0]}</span></div></a>`, "section"),
+  T("w4 split2", `
+    <div class="th"><h2>Running at home</h2><a class="thr" href="#projects" data-go="projects">All projects</a></div>
+    <div class="pane">
+      <h3>Homelab (megatron &amp; k3s)</h3>
+      <p class="d">One Proxmox desktop tower running an OMV NAS VM, on-demand GPU VMs, and a k3s node synced via Argo CD (Forgejo, Authelia, OpenBao, Traefik, and Grafana/Loki).</p>
+      ${chips(["Proxmox","k3s","Argo CD","OpenBao"])}
+      <div class="links">
+        <a href="${D(C.fj[1])}/forgejo-admin/k3s-gitops" target="_blank" rel="noopener">k3s-gitops <span class="go" aria-hidden="true">↗</span></a>
       </div>
-      <img src="${A}projects/fractal_1773779249.jpg" alt="" loading="eager">
-    </div>`, "section", `aria-label="Featured project: Mandelbrot Visualizer"`),
+    </div>
+    <div class="pane">
+      <h3>Moldova Watchers</h3>
+      <p class="d">C# trackers and dashboards running on the cluster for Chișinău rentals, cars, and local IT jobs with price history and trend charts.</p>
+      ${chips(["C#",".NET","PostGIS","Hangfire"])}
+      <div class="links">
+        <a href="https://rw.plesu.net" target="_blank" rel="noopener">RentWatch <span class="go" aria-hidden="true">↗</span></a>
+        <a href="https://cw.plesu.net" target="_blank" rel="noopener">CarWatch <span class="go" aria-hidden="true">↗</span></a>
+        <a href="https://jw.plesu.net" target="_blank" rel="noopener">JobWatch <span class="go" aria-hidden="true">↗</span></a>
+      </div>
+    </div>`, "section", `aria-label="Running at home"`),
+  T("w2", `
+    <div class="th"><h2>Bookshelf</h2></div>
+    <div class="tb">
+      <ul class="list-simple">
+        <li><strong>Fiction favorites:</strong> <em>Candide</em>, <em>Dune</em>, <em>The End of Eternity</em></li>
+        <li><strong>Non-fiction:</strong> <em>The Lessons of History</em>, <em>Walden</em></li>
+        <li><strong>Up next:</strong> <em>Summa Technologiae</em>, <em>The World-Ending Fire</em></li>
+      </ul>
+    </div>`, "section"),
+  T("w2", `
+    <div class="th"><h2>Off-screen</h2></div>
+    <div class="tb">
+      <ul class="list-simple">
+        <li><strong>Repairable gear:</strong> Framework 13, Fairphone 6</li>
+        <li><strong>Keyboards:</strong> hand-wired Dactyl Manuform (work), Ferris Sweep</li>
+        <li><strong>Running:</strong> Garmin 255, Coros strap, Altra Escalante 3, bone-conduction headphones</li>
+      </ul>
+    </div>`, "section"),
 ].join(""),
 
 experience: () => [
   `<header class="ph">
-    <div><h1>Work &amp; education</h1><p class="d">Backend, embedded, and a master's degree on the side.</p></div>
-    <div class="tools"><a class="btn" href="${RESUME}" target="_blank" rel="noopener">Résumé (PDF)</a></div>
+    <div><h1>Experience</h1><p class="d">Work history, education, and certifications.</p></div>
+    <div class="tools"><a class="btn" href="${RESUME()}" target="_blank" rel="noopener">Résumé (PDF) <span class="go" aria-hidden="true">↗</span></a></div>
   </header>`,
   T("w4", `
     <div class="th"><h2>Work history</h2></div>
-    <div class="thead"><span>Period</span><span>Position</span></div>
+    <div class="thead"><span>Period</span><span>Role &amp; notes</span></div>
     <div class="rows">
       <div class="row">
         <div class="when mono">May 2026 – Present</div>
-        <div><div class="ttl"><h3>.NET Engineer – Esempla Systems</h3><span class="badge ok">Current</span></div>
-          <p class="d">Chișinău, Moldova · GovTech and digital public services.</p>
-          ${chips(["C#",".NET"])}</div>
+        <div><div class="ttl"><h3>Esempla Systems</h3><span class="badge ok">Current</span></div>
+          <p class="sub">.NET Developer · Chișinău, Moldova</p>
+          <p class="d">Working on GovTech and digital public services in C# and .NET.</p>
+          ${chips(["C#",".NET","Kubernetes","Azure","PostgreSQL","Redis"])}</div>
       </div>
       <div class="row">
         <div class="when mono">Nov 2025 – May 2026</div>
-        <div><div class="ttl"><h3>.NET Backend Engineer – Jivy Group</h3></div>
-          <!-- TODO(owner): add 2–3 achievements -->
-          <p class="d">AI assistant platform.</p>
-          ${chips(["C#",".NET"])}</div>
+        <div><div class="ttl"><h3>Jivy Group</h3></div>
+          <p class="sub">.NET Backend · Chișinău, Moldova</p>
+          <p class="d">Backend services in C#, ASP.NET Core, and SQL Server for a multi-tenant AI assistant with Azure RAG search.</p>
+          ${chips(["C#","ASP.NET Core","SQL Server","Azure"])}</div>
       </div>
       <div class="row">
         <div class="when mono">Mar 2023 – Mar 2024</div>
-        <div><div class="ttl"><h3>Embedded Software Engineer – AROBS Software</h3></div>
-          <!-- TODO(owner): add 2–3 achievements -->
-          <p class="d">Automotive safety software (ISO 26262).</p>
+        <div><div class="ttl"><h3>AROBS Software</h3></div>
+          <p class="sub">Embedded Software · Chișinău, Moldova</p>
+          <p class="d">Embedded C monitoring software and HIL tests for automotive safety (ISO 26262).</p>
           ${chips(["Embedded C","ISO 26262"])}</div>
       </div>
     </div>`, "section"),
   T("w4", `
-    <div class="th"><h2>Education &amp; certification</h2></div>
+    <div class="th"><h2>Education &amp; certifications</h2></div>
+    <div class="thead"><span>Dates / Expiry</span><span>Credential</span></div>
     <div class="rows">
       <div class="row">
         <div class="when mono">2024 – 2026</div>
         <div><h3>Master's Degree in Information Technology</h3>
-          <p class="d">Technical University of Moldova · Chișinău, Moldova</p></div>
+          <p class="sub">Technical University of Moldova · Chișinău</p>
+          <p class="d">Thesis: <em>ErgoType</em> — optimizing keyboard key layouts with genetic algorithms.</p></div>
       </div>
       <div class="row">
-        <div class="when mono">Nov 2026</div>
-        <div><h3><a href="https://learn.microsoft.com/en-us/users/catalinplesu/credentials/edbe30042c4d7e87" target="_blank" rel="noopener">Azure AI Cloud Developer Associate <span class="go">↗</span></a></h3>
-          <p class="d">Microsoft Certified</p>
+        <div class="when mono">Exp. Dec 2028</div>
+        <div><h3><a href="https://www.credly.com/badges/a3e7abfb-7670-42b4-8e64-1f6eec64c3e1/public_url" target="_blank" rel="noopener">CKAD: Certified Kubernetes Application Developer <span class="go" aria-hidden="true">↗</span></a></h3>
+          <p class="sub">The Linux Foundation</p>
+          ${chips(["Kubernetes"])}</div>
+      </div>
+      <div class="row">
+        <div class="when mono">Exp. Nov 2027</div>
+        <div><h3><a href="https://learn.microsoft.com/en-us/users/catalinplesu/credentials/edbe30042c4d7e87" target="_blank" rel="noopener">Azure AI Cloud Developer Associate <span class="go" aria-hidden="true">↗</span></a></h3>
+          <p class="sub">Microsoft</p>
           ${chips(["AI-200"])}</div>
       </div>
     </div>`, "section"),
 ].join(""),
 
 projects: () => {
-  const P = (title, tag, desc, tech, links, imgs, cat, status = "", wide = false) => {
-    const cover = imgs.length ? `<div class="cover" data-gallery="${encodeURIComponent(JSON.stringify({title,imgs}))}" tabindex="0" role="button" aria-label="Open gallery: ${title}, ${imgs.length} images"><img src="${A}projects/${imgs[0]}" alt="${title}" loading="eager"><span class="count">${imgs.length} images</span></div>` : ``;
-    return T(`proj${imgs.length ? "" : " compact"}${wide ? " wide" : ""}`, `${cover}<div class="pb"><div class="meta"><span class="k">${tag}</span>${status ? `<span class="badge warn">${status}</span>` : ``}</div><h2>${title}</h2><p class="d">${desc}</p>${chips(tech)}${links.length ? `<div class="links">${links.map(([l,u])=>`<a href="${u}" target="_blank" rel="noopener">${l} <span class="go">↗</span></a>`).join("")}</div>` : ``}</div>`, "article", `data-cat="${cat}"`);
+  const P = (title, tag, desc, tech, links, imgs, cat, wide = false) => {
+    const cover = imgs.length ? `<div class="cover" data-gallery="${encodeURIComponent(JSON.stringify({title,imgs}))}" tabindex="0" role="button" aria-label="Open gallery: ${title}, ${imgs.length} ${imgs.length === 1 ? "image" : "images"}"><img src="${A}projects/${imgs[0][0]}" alt="${imgs[0][1]}" loading="eager"><span class="count">${imgs.length} ${imgs.length === 1 ? "image" : "images"}</span></div>` : ``;
+    return T(`proj${wide ? " wide" : ""}`, `${cover}<div class="pb"><div class="meta"><span class="k">${tag}</span></div><h2>${title}</h2><p class="d">${desc}</p>${chips(tech)}${links.length ? `<div class="links">${links.map(([l,u])=>`<a href="${u}" target="_blank" rel="noopener">${l} <span class="go" aria-hidden="true">↗</span></a>`).join("")}</div>` : ``}</div>`, "article", `data-cat="${cat}"`);
   };
-  const gh = "https://github.com/CatalinPlesu";
-  const filters = [["all","All"],["software","Software"],["hardware","Hardware"],["data","Data"],["thesis","Thesis"]];
+  const gh = D(C.gh[1]);
+  const fj = D(C.fj[1]);
+  const filters = [["all","All"],["csharp","C# & Web"],["infra","Infra & Linux"],["hardware","Hardware"]];
   return [
   `<header class="ph">
-    <div><h1>Projects</h1><p class="d">Software, hardware and theses.</p></div>
+    <div><h1>Projects</h1><p class="d">Things I run on my home cluster, C# apps, Linux scripts, and keyboards.</p></div>
     <div class="tools">
       <div class="filters" role="group" aria-label="Filter projects">${filters.map(([v,l],i)=>`<button class="btn" data-filter="${v}" aria-pressed="${i===0}">${l}</button>`).join("")}</div>
-      <a class="btn" href="${gh}" target="_blank" rel="noopener">GitHub <span class="go">↗</span></a>
+      <a class="btn" href="${fj}" target="_blank" rel="noopener">Forgejo <span class="go" aria-hidden="true">↗</span></a>
+      <a class="btn" href="${gh}" target="_blank" rel="noopener">GitHub <span class="go" aria-hidden="true">↗</span></a>
     </div>
   </header>`,
-  P("Mandelbrot Visualizer","Rust · graphics","Interactive fractal explorer with a Dear ImGui panel. Multithreaded CPU rendering, zoom, color schemes and near-Julia sets.",["Rust","Dear ImGui"],[["Demo","https://www.youtube.com/watch?v=Usu4ykRMAC8"],["Source",gh+"/mandelbrot"]],["fractal_1773779249.jpg","fractal_1773567169.jpg","fractal_1773567034.jpg","fractal_1773565254.jpg","fractal_1773565108.jpg"],"software"),
-  P("Moldova Job Market Scraper","Data","ETL pipeline over Moldovan job boards tracking hiring trends, stack frequency and salary ranges.",["Python","Pandas","systemd"],[["GitHub",gh+"/job-market"]],["job-openings.jpg","job-specializations.jpg","job-responsabilities.jpg"],"data","In progress"),
-  P("8-bit CPU","Hardware · Logisim","A working 8-bit CPU built from logic gates (ALU, registers, control unit, memory bus) plus a Python assembler for its custom ISA.",["Logisim","Python"],[["GitHub",gh+"/8_bit_cpu"]],["cpu.png","alu.png"],"hardware"),
-  P("Keyboard Builds","Hardware","A DIY Dactyl Manuform (tented, hand-wired, QMK), two Ferris Sweeps, and the Franken Pad macropad I use every day.",["QMK","Hand-wired","3D printed"],[["Franken Pad source",gh+"/franken_pad"]],["dactyl-manuform.jpg","ferris-sweep.jpg"],"hardware","",true),
-  P("Canti IoT","Bachelor's thesis","Open-hardware environmental monitor: an ESP32-C3 device with a BME680 and extra sensors, plus a Flutter companion app with alerts.",["ESP32","C++","Flutter"],[["App",gh+"/Canti-Hub"],["Device",gh+"/Canti-1"]],["canti-1.png","canti-hub.png"],"hardware thesis","",true),
-  `<div class="pdiv" aria-hidden="true">More projects</div>`,
-  P("ErgoType","Master's thesis","Genetic algorithm for keyboard layout optimization against a configurable ergonomic fitness function. About 10–15% better than Asset on the tested corpus.",["Python","UV","Genetic algorithms"],[["Source",gh+"/ErgoType.2"]],[],"thesis"),
-  P("TimeSheet Bot","Telegram bot","Personal time tracking with Clean Architecture and DDD. SQLite storage, ScottPlot analytics charts and background workers for scheduled automation.",["C#","Clean Architecture","SQLite"],[],[],"software"),
-  P("CV Builder","Web app","Tag-driven Rails app: enter your data once and generate a polished PDF through a pdflatex pipeline.",["Ruby on Rails","LaTeX","Podman"],[["Source",gh+"/cv_builder"]],[],"software"),
+  P("Homelab (megatron & k3s)","Infra · Proxmox & k3s","Single Proxmox desktop tower (megatron, Ryzen 7 5700G) running an OMV NAS VM, GPU VMs (ai-linux, win-gaming), and a k3s node managed via Argo CD for Forgejo, Authelia, OpenBao, Traefik, PostgreSQL, Grafana/Loki, and smart-plug power metrics.",["Proxmox","k3s","Argo CD","OpenBao","Grafana"],[["k3s-gitops",fj+"/forgejo-admin/k3s-gitops"]],[["megatron-grafana.jpg","Grafana — k3s namespace resource and network metrics"],["megatron-proxmox.jpg","Proxmox — megatron host running omv, ai-linux, win-gaming, and k3s"],["megatron-power.jpg","Grafana — smart-plug power and mains monitoring"]],"infra",true),
+  P("Keyboard Builds","Hardware","A tented, hand-wired Dactyl Manuform I tweaked and 3D-printed (daily driver at work) and two 34-key Ferris Sweeps.",["QMK","Vial","Hand-wired","3D printed"],[["Dactyl",gh+"/dactyl_manuform_6x6_4"],["Ferris Sweep",gh+"/ferris_sweep_v2_2"]],[["dactyl-manuform.jpg","Hand-wired Dactyl Manuform"],["ferris-sweep.jpg","34-key Ferris Sweep"]],"hardware",true),
+  P("RentWatch","C# · .NET 10","Tracks ~6,000 Chișinău apartment listings daily to surface price history, view counts, duplicates, and suspicious sellers on a Leaflet map.",["C#","ASP.NET Core","PostGIS","Hangfire"],[["Live", "https://rw.plesu.net"],["Source",fj+"/watch/rent-watch"]],[],"csharp"),
+  P("CarWatch & JobWatch","C# · .NET","Market trackers for Moldovan cars and IT job boards, covering make/model share over time, parts-based repair estimates, fuel cost comparisons, and job postings.",["C#","Minimal APIs","Authelia","Chart.js"],[["CarWatch","https://cw.plesu.net"],["JobWatch","https://jw.plesu.net"],["Repos",fj+"/watch"]],[],"csharp"),
+  P("Fedora setup","Linux · automation","Ordered, idempotent migrations for provisioning my laptop with desktop apps, keyd Alt/Super swap, KDE shortcuts, Tailscale, .NET SDKs, and Nix tools in one <code class=\"mono\">./up</code> run.",["Shell","Fedora","Nix","Podman"],[["setup",gh+"/setup"],["dotfiles",gh+"/dotfiles"]],[],"infra"),
   ].join("");
 },
 
 contact: () => {
-  const L = (icon, svc, account, href) => `<a class="row" href="${href}" target="_blank" rel="noopener"><span class="svc"><i class="ico" ${ICON(icon)}></i>${svc}</span><span>${account}</span><span class="addr mono d">${addr(href)}</span><span class="go">↗</span></a>`;
+  const L = (icon, svc, account, detail, href, ext = true) => `<a class="row" href="${href}"${ext ? ' target="_blank" rel="noopener"' : ""}><span class="svc"><i class="ico" ${ICON(icon)}></i>${svc}</span><span class="mono">${account}</span><span class="addr ${ext ? "mono " : ""}mu">${detail}</span><span class="go" aria-hidden="true">${ext ? "↗" : ""}</span></a>`;
+  const email = D(C.email);
   return [
-  `<header class="ph"><div><h1>Contact</h1></div></header>`,
+  `<header class="ph"><div><h1>Contact</h1><p class="d">Best way to reach me is email or Telegram.</p></div></header>`,
   T("w4", `
     <div class="th"><h2>Find me online</h2></div>
-    <div class="thead"><span>Service</span><span>Account</span><span>Address</span><span></span></div>
+    <div class="thead"><span>Service</span><span>Account</span><span>Address / Notes</span><span></span></div>
     <div class="rows">
-      ${L("linkedin-in","LinkedIn","Cătălin Pleșu","https://www.linkedin.com/in/catalin-plesu/")}
-      ${L("github","GitHub","CatalinPlesu","https://github.com/CatalinPlesu")}
-      ${L("file-lines","Résumé","PDF",RESUME)}
-      ${L("telegram","Telegram","@catalinplesu","https://t.me/catalinplesu")}
-      ${L("youtube","YouTube","Channel","https://www.youtube.com/channel/UC752pTuCebS37pCYwYPirow")}
-      <div class="row"><span class="svc"><i class="ico" ${ICON("envelope")}></i>Email</span><span class="em mono d" id="em"></span><span class="addr"></span><span></span></div>
+      ${L("envelope","Email",email,"Direct email","mail"+"to:"+email,false)}
+      ${L("telegram","Telegram",D(C.tg[0]),addr(D(C.tg[1])),D(C.tg[1]))}
+      ${L("github","GitHub",D(C.gh[0]),addr(D(C.gh[1])),D(C.gh[1]))}
+      ${L("git","Forgejo","Self-hosted Git",addr(D(C.fj[1])),D(C.fj[1]))}
+      ${L("linkedin-in","LinkedIn",D(C.li[0]),addr(D(C.li[1])),D(C.li[1]))}
+      ${L("file-lines","Résumé",C.cv[0],addr(RESUME()),RESUME())}
     </div>`, "section"),
   ].join("");
 },
 };
 const NAV = [["home","Home"],["experience","Experience"],["projects","Projects"],["contact","Contact"]];
+const TITLES = {home:"Cătălin Pleșu",experience:"Experience — Cătălin Pleșu",projects:"Projects — Cătălin Pleșu",contact:"Contact — Cătălin Pleșu"};
 
 const app = document.getElementById("app");
-let page = "home";
+let page = "";
 
-function render(p, push = true) {
-  page = PAGES[p] ? p : "home";
-  app.innerHTML = `<nav class="nav" aria-label="Primary"><a class="brand" href="#home" data-go="home"><i aria-hidden="true"></i><span>Cătălin Pleșu</span></a><ul>${NAV.map(([id,l])=>`<li><button data-go="${id}"${id==="projects"?' class="cta"':""}${id===page?' aria-current="page"':""}>${id==="projects"?`<span>${l}</span>`:l}</button></li>`).join("")}</ul><button class="nic" data-toggle-theme aria-label="Toggle light and dark theme">${MOON_SVG}${SUN_SVG}</button></nav>
-    <main class="grid pg-${page}">${PAGES[page]()}</main>
+function mountShell() {
+  app.innerHTML = `<nav class="nav" aria-label="Primary"><a class="brand" href="#home" data-go="home" aria-label="Cătălin Pleșu — Home"><i aria-hidden="true"></i><span>Cătălin Pleșu</span></a><ul>${NAV.map(([id,l])=>`<li><a href="#${id}" data-go="${id}">${l}</a></li>`).join("")}</ul><button class="nic" data-toggle-theme aria-label="Toggle theme">${MOON_SVG}${SUN_SVG}</button></nav>
+    <main id="pg" class="grid" tabindex="-1"></main>
     <footer>© ${new Date().getFullYear()} Cătălin Pleșu</footer>
     <div id="lb" role="dialog" aria-modal="true" aria-label="Gallery"><button class="x" type="button" aria-label="Close">×</button><div class="in"></div></div>`;
-  const em = document.getElementById("em");
-  if (em) em.textContent = atob("Y2F0YWxpbkBwbGVzdS5uZXQ=");
+}
+
+function render(p, push = true) {
+  const target = PAGES[p] ? p : "home";
+  if (push && target === page) return;
+  page = target;
+  document.title = TITLES[page] || "Cătălin Pleșu";
+  app.querySelectorAll("nav ul a[data-go]").forEach(a => {
+    if (a.dataset.go === page) a.setAttribute("aria-current", "page");
+    else a.removeAttribute("aria-current");
+  });
+  const main = document.getElementById("pg");
+  main.className = `grid pg-${page}`;
+  main.innerHTML = PAGES[page]();
   try { window.scrollTo({top:0,left:0,behavior:"instant"}); } catch (e) { window.scrollTo(0, 0); }
-  if (push) try { history.pushState(null, "", "#" + page); } catch (e) {}
+  if (push) {
+    try { history.pushState(null, "", "#" + page); } catch (e) {}
+    if (window.goatcounter && typeof window.goatcounter.count === "function") window.goatcounter.count({ path: "/" + page });
+    main.focus({ preventScroll: true });
+  }
   tick();
 }
 
@@ -370,29 +436,40 @@ let lbFrom = null;
 function openLb(cv) {
   const d = JSON.parse(decodeURIComponent(cv.dataset.gallery));
   const box = document.getElementById("lb");
-  box.querySelector(".in").innerHTML = `<h2>${d.title}</h2>` + d.imgs.map(i => `<img src="${A}projects/${i}" alt="" loading="lazy">`).join("");
+  box.querySelector(".in").innerHTML = `<h2>${d.title}</h2>` + d.imgs.map(([src, cap]) => `<figure><img src="${A}projects/${src}" alt="${cap}" loading="lazy"><figcaption>${cap}</figcaption></figure>`).join("");
+  box.scrollTop = 0;
+  document.body.style.overflow = "hidden";
   box.classList.add("on");
   lbFrom = cv;
   box.querySelector(".x").focus();
 }
 function closeLb() {
   const box = document.getElementById("lb");
-  if (!box.classList.contains("on")) return;
+  if (!box || !box.classList.contains("on")) return;
   box.classList.remove("on");
+  document.body.style.overflow = "";
   if (lbFrom) { lbFrom.focus(); lbFrom = null; }
 }
 
 document.addEventListener("click", e => {
-  if (document.getElementById("lb").classList.contains("on")) { closeLb(); return; }
+  const lb = document.getElementById("lb");
+  if (lb && lb.classList.contains("on")) {
+    if (!e.target.closest("#lb .in") || e.target.closest("#lb .x")) closeLb();
+    return;
+  }
   const g = e.target.closest("[data-go]");
-  if (g) { e.preventDefault(); render(g.dataset.go); return; }
+  if (g) {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+    e.preventDefault();
+    render(g.dataset.go);
+    return;
+  }
   const f = e.target.closest("[data-filter]");
   if (f) {
     app.querySelectorAll("[data-filter]").forEach(b => b.setAttribute("aria-pressed", b === f));
     const v = f.dataset.filter;
     app.querySelectorAll(".proj").forEach(p => { p.hidden = v !== "all" && !(p.dataset.cat || "").split(" ").includes(v); });
-    const div = app.querySelector(".pdiv");
-    if (div) div.hidden = v !== "all" && ![...app.querySelectorAll(".proj.compact")].some(p => !p.hidden);
+    app.querySelector(".pg-projects").classList.toggle("filtered", v !== "all");
     return;
   }
   if (e.target.closest("[data-toggle-theme]")) { setTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark"); return; }
@@ -400,19 +477,31 @@ document.addEventListener("click", e => {
   if (cv) openLb(cv);
 });
 addEventListener("keydown", e => {
+  const lb = document.getElementById("lb");
   if (e.key === "Escape") closeLb();
+  if (e.key === "Tab" && lb && lb.classList.contains("on")) { e.preventDefault(); lb.querySelector(".x")?.focus(); return; }
   if ((e.key === "Enter" || e.key === " ") && e.target instanceof Element && e.target.matches("[data-gallery]")) { e.preventDefault(); openLb(e.target); }
 });
-["copy","cut","contextmenu","dragstart"].forEach(t => document.addEventListener(t, e => { if (e.target.closest && e.target.closest(".em")) e.preventDefault(); }));
 
 function setTheme(t) {
   document.documentElement.dataset.theme = t;
+  const m = document.querySelector('meta[name="theme-color"]');
+  if (m) m.content = t === "dark" ? "#1a1d21" : "#2f343b";
+  const btn = document.querySelector("[data-toggle-theme]");
+  if (btn) {
+    btn.setAttribute("aria-label", t === "dark" ? "Switch to light theme" : "Switch to dark theme");
+    btn.setAttribute("aria-pressed", String(t === "dark"));
+  }
   try { localStorage.setItem("theme", t); } catch (e) {}
 }
-addEventListener("popstate", () => { const p = location.hash.slice(1); if (PAGES[p] && p !== page) render(p, false); });
+addEventListener("popstate", () => {
+  closeLb();
+  const p = location.hash.slice(1) || "home";
+  if (PAGES[p] && p !== page) render(p, false);
+});
 
-let t0 = "light"; try { t0 = localStorage.getItem("theme") || "light"; } catch (e) {}
-setTheme(t0);
+mountShell();
+setTheme(document.documentElement.dataset.theme || "light");
 render(location.hash.slice(1) || "home", false);
 </script>
 <script data-goatcounter="https://gc.plesu.net/count" async src="https://gc.plesu.net/count.js"></script>
