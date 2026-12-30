@@ -91,8 +91,8 @@ p{line-height:1.5}
 a.cell:hover{background:var(--sel)}
 
 .profile .tb{display:flex;gap:16px;align-items:stretch}
-.pface{width:160px;flex:none;position:relative}
-.pface picture,.pface img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.pface{width:160px;flex:none;position:relative;aspect-ratio:337/470;align-self:flex-start}
+.pface picture,.pface img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0%}
 .ptext{flex:1;min-width:0}
 .ptext p{margin-top:4px}
 .bio{margin-top:10px;color:var(--mu)}
@@ -158,7 +158,7 @@ footer{max-width:1160px;margin:auto auto 0;width:100%;padding:10px 16px 14px;tex
   .nav{gap:6px;padding:0 10px}
   .nav ul button{padding:0 9px}
   .profile .tb{flex-direction:column}
-  .profile .pface{width:100%;height:200px}
+  .profile .pface{width:100%;max-width:200px;height:auto;aspect-ratio:337/470;align-self:center}
   .cells.contact{background:var(--tile);grid-template-columns:repeat(2,1fr)}
   .cells.contact .cell{border-bottom:1px solid var(--line2)}
   .cells.contact .cell:last-child{border-bottom:0}
